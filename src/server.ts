@@ -1,7 +1,7 @@
 import app from "./app.js";
 
-const puerto = Number(process.env.PORT) || 3000;
+const PORT = process.env.PORT || 3000;
 
-app.listen(puerto, () => {
-  console.log(`Servidor ejecutándose en http://localhost:${puerto}`);
+app.listen(PORT, () => {
+  console.log(`🏐 Servidor Liga Volley corriendo en http://localhost:${PORT}`);
 });

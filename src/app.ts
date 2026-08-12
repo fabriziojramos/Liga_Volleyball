@@ -1,4 +1,5 @@
 import express from "express";
+import teamRoutes from "./routes/team.routes.js";
 import arbitrosRouter from "./routes/arbitros.routes.js";
 import torneosRouter from "./routes/torneos.routes.js";
 
@@ -19,6 +20,7 @@ app.get("/", (_req, res) => {
 
 app.use("/api/arbitros", arbitrosRouter);
 app.use("/api/torneos", torneosRouter);
+app.use("/api/equipos", teamRoutes);
 
 app.use((_req, res) => {
   res.status(404).json({
